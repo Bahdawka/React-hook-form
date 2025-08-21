@@ -1,5 +1,5 @@
 # React Hook Form 
-- Deploy link on Vercel: 
+- Deploy link on Vercel: https://react-hook-form-beryl-phi.vercel.app/
 
 ## English [UA version below]
 

@@ -1,5 +1,5 @@
 # React Hook Form 
-- Deploy link on Vercel: 
+- Deploy link on Vercel: https://react-hook-form-beryl-phi.vercel.app/
 
 ## English [UA version below]
 
@@ -23,6 +23,14 @@ This project is a hands-on learning exercise focused on mastering [React Hook Fo
   - Responsive design
 - **Form Validation**: Error handling with visual feedback
 - **Modern Development Setup**: Vite + TypeScript + React configuration
+
+#### Additional Features Implemented
+
+- **Live Validation Feedback**: Real-time validation messages and success indicators as the user types
+- **TypeScript Types for Form Data**: Strong typing for form fields and validation
+- **Form State Watching**: Use of `useWatch` for dynamic feedback on input validity
+- **Accessibility Improvements**: Proper label associations and accessible error messages
+- **Code Structure**: Clean separation of concerns and reusable form logic
 
 ### Project Structure
 
@@ -85,6 +93,14 @@ react-hook-form/
   - Адаптивним дизайном
 - **Валідація форм**: Обробка помилок з візуальним зворотним зв'язком
 - **Сучасне налаштування розробки**: Конфігурація Vite + TypeScript + React
+
+#### Додатково реалізовано
+
+- **Живий зворотний зв'язок валідації**: Миттєві повідомлення про помилки та індикатори успіху під час введення
+- **Типізація TypeScript для даних форми**: Строга типізація полів форми та валідації
+- **Відстеження стану форми**: Використання `useWatch` для динамічного зворотного зв'язку щодо валідності полів
+- **Покращення доступності**: Коректні асоціації label та доступні повідомлення про помилки
+- **Структура коду**: Чітке розділення логіки та повторне використання коду
 
 ### Структура проекту
 
